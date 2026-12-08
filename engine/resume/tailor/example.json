@@ -1,0 +1,32 @@
+{
+  "lane": "A",
+  "company": "Example Co",
+  "role": "Example Role",
+  "headline": "Example Role | your angle",
+  "eln_title": "Your current title",
+  "summary": "Summary rewritten for this posting, using its exact words where true.",
+  "skills": [
+    [
+      "Group",
+      "..."
+    ],
+    [
+      "Group",
+      "..."
+    ],
+    [
+      "Group",
+      "..."
+    ]
+  ],
+  "eln": [
+    "a1",
+    "a2"
+  ],
+  "jd_keywords": [
+    "keyword one",
+    "keyword two"
+  ],
+  "jd_gaps_ok": [],
+  "file_label": "Example Co"
+}

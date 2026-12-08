@@ -1,0 +1,155 @@
+{
+  "_note": "Your master resume data. Every claim here must be true. Bullets have a 'text' (always true) and an optional 'xyz' impact version that renders only when every metric it 'needs' is filled in 'metrics'. The agent may tailor wording, never facts.",
+  "name": "Your Name",
+  "email": "you@example.com",
+  "contact": [
+    {
+      "text": "City, ST"
+    },
+    {
+      "text": "555-555-5555",
+      "url": "tel:+15555555555"
+    },
+    {
+      "text": "you@example.com",
+      "url": "mailto:you@example.com"
+    },
+    {
+      "text": "linkedin.com/in/you",
+      "url": "https://linkedin.com/in/you"
+    }
+  ],
+  "lanes": {
+    "A": {
+      "label": "Lane A",
+      "headline": "Your headline for lane A",
+      "summary": "Two or three true sentences about who you are for this kind of role.",
+      "skills": [
+        [
+          "Skill group 1",
+          "tool, tool, method"
+        ],
+        [
+          "Skill group 2",
+          "tool, tool, method"
+        ],
+        [
+          "Skill group 3",
+          "tool, tool, method"
+        ]
+      ],
+      "eln": [
+        "a1",
+        "a2"
+      ]
+    },
+    "B": {
+      "label": "Lane B",
+      "headline": "Your headline for lane B",
+      "summary": "Summary for lane B.",
+      "skills": [
+        [
+          "Skill group 1",
+          "..."
+        ],
+        [
+          "Skill group 2",
+          "..."
+        ],
+        [
+          "Skill group 3",
+          "..."
+        ]
+      ],
+      "eln": [
+        "a1",
+        "a2"
+      ]
+    },
+    "C": {
+      "label": "Lane C",
+      "headline": "Your headline for lane C",
+      "summary": "Summary for lane C.",
+      "skills": [
+        [
+          "Skill group 1",
+          "..."
+        ],
+        [
+          "Skill group 2",
+          "..."
+        ],
+        [
+          "Skill group 3",
+          "..."
+        ]
+      ],
+      "eln": [
+        "a1",
+        "a2"
+      ]
+    }
+  },
+  "eln_role": {
+    "title": "Your current title",
+    "org": "Your current company",
+    "dates": "2021 – Present",
+    "place": "Remote"
+  },
+  "eln_bullets": {
+    "a1": {
+      "text": "Did a real thing by using a real method, for a real audience."
+    },
+    "a2": {
+      "text": "Built a real system that helped the team.",
+      "xyz": "Saved {hours_saved_week} hours a week by building a real system.",
+      "needs": [
+        "hours_saved_week"
+      ]
+    }
+  },
+  "experience": [
+    {
+      "title": "Previous title",
+      "org": "Previous company",
+      "dates": "2018 – 2021",
+      "place": "City, ST",
+      "bullets": {
+        "all": [
+          "A true bullet from this role."
+        ]
+      }
+    }
+  ],
+  "credentials": [
+    {
+      "text": "A certificate you earned, issuer, year"
+    }
+  ],
+  "leadership": [
+    "A volunteer or leadership role (years)"
+  ],
+  "education": [
+    [
+      "Your school",
+      "Degree or program"
+    ]
+  ],
+  "metrics": {
+    "_how": "Fill a value only when it is true; leave null otherwise.",
+    "hours_saved_week": null
+  },
+  "portal": {
+    "current_title": "",
+    "current_employer": "",
+    "years_experience": "",
+    "education": "",
+    "location": "",
+    "work_auth": "",
+    "sponsorship": "",
+    "linkedin": "",
+    "website": "",
+    "github": ""
+  },
+  "confirmed_answers": {}
+}

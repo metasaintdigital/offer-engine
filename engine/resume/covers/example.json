@@ -1,0 +1,14 @@
+{
+  "company": "Example Co",
+  "role": "Example Role",
+  "greeting": "Dear Example Co hiring team,",
+  "file_label": "Example Co",
+  "tailor": "tailor/example.json",
+  "paragraphs": [
+    "I'm applying for the Example Role at Example Co. One true line on why you fit.",
+    "A real story that matches the job's top need.",
+    "A second real story.",
+    "Why this company, specifically.",
+    "A short close and thank you."
+  ]
+}

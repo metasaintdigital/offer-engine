@@ -1,0 +1,6 @@
+__pycache__/
+Icon
+.DS_Store
+engine/resume/resume_master.json
+engine/resume/out/
+engine/scout_latest.*
